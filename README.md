@@ -48,7 +48,7 @@ npm install
 node server.js
 
 Server runs on:
-http://localhost:5000
+http://localhost:3000/
 
 📌 Example Input
 “She created an order tracker and SOP but it is not used. 14% rejection in line 3.”
