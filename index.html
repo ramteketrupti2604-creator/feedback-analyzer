@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Feedback Analyzer</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    textarea {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #3498db;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #2980b9;
+    }
+
+    .card {
+      background: white;
+      margin-top: 15px;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .score {
+      font-size: 20px;
+      font-weight: bold;
+      color: #27ae60;
+    }
+
+    .negative {
+      color: #e74c3c;
+    }
+
+    .positive {
+      color: #2ecc71;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <h2>Supervisor Feedback Analyzer</h2>
+
+  <textarea id="inputText" rows="6" placeholder="Paste transcript here..."></textarea>
+
+  <button onclick="analyze()">Run Analysis</button>
+
+  <div id="output"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
